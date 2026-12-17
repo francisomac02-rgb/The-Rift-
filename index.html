@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101020">
+  <title>Your Discord Community</title>
+  <style>
+    :root {
+      --bg: #0b0b16;
+      --panel: #151528;
+      --purple: #8b5cf6;
+      --blue: #5865f2;
+      --text: #f5f3ff;
+      --muted: #b7b3ca;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(111, 66, 193, .25), transparent 55%),
+        var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 90%); margin: auto; }
+    header { padding: 22px 0; }
+    nav { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: .4px; }
+    .brand span { color: #b69aff; }
+    .nav-links { display: flex; gap: 22px; color: var(--muted); font-size: .95rem; }
+    .nav-links a:hover { color: white; }
+    .hero { text-align: center; padding: 92px 0 78px; }
+    .pill {
+      display: inline-block; padding: 7px 13px; border: 1px solid #55417d;
+      background: rgba(139, 92, 246, .12); border-radius: 999px;
+      color: #d7c7ff; font-size: .85rem;
+    }
+    h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; margin: 22px 0 16px; }
+    h1 span { color: #b69aff; }
+    .intro { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: 1.1rem; }
+    .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn {
+      display: inline-block; padding: 13px 22px; border-radius: 12px;
+      font-weight: 750; transition: transform .2s, filter .2s;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+    .primary { background: var(--blue); color: white; box-shadow: 0 8px 30px #5865f244; }
+    .secondary { border: 1px solid #45415d; background: #17172a; }
+    section { padding: 55px 0; }
+    .section-title { text-align: center; margin-bottom: 30px; }
+    .section-title h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0 0 8px; }
+    .section-title p { color: var(--muted); margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+    .card {
+      background: linear-gradient(145deg, #19192e, #111120);
+      border: 1px solid #292943; border-radius: 18px; padding: 24px;
+    }
+    .icon { font-size: 1.8rem; }
+    .card h3 { margin: 12px 0 5px; }
+    .card p { color: var(--muted); margin: 0; }
+    .join-box {
+      text-align: center; padding: 42px 24px; border-radius: 22px;
+      background: linear-gradient(120deg, #30205a, #171b43);
+      border: 1px solid #514078;
+    }
+    .join-box p { color: #d1c9e8; }
+    footer { padding: 28px 0; text-align: center; color: #918ca8; border-top: 1px solid #242438; font-size: .9rem; }
+    @media (max-width: 720px) {
+      .nav-links { gap: 12px; font-size: .85rem; }
+      .cards { grid-template-columns: 1fr; }
+      .hero { padding: 70px 0 55px; }
+    }
+    @media (max-width: 430px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      .nav-links { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav>
+      <a class="brand" href="#">YOUR<span>SERVER</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#join">Join</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <span class="pill">✦ YOUR NEW COMMUNITY AWAITS</span>
+      <h1>Find your people.<br><span>Join the community.</span></h1>
+      <p class="intro">A place to chat, make friends, play games, and share good moments. Come be part of the community!</p>
+      <div class="actions">
+        <a class="btn primary" href="https://discord.gg/tWGAX5j73h" target="_blank" rel="noopener">Join our Discord ↗</a>
+        <a class="btn secondary" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <section id="about" class="wrap">
+      <div class="section-title">
+        <h2>About our server</h2>
+        <p>More than a server — a place to connect.</p>
+      </div>
+      <div class="card">
+        <p>Welcome! We're building a friendly community where members can meet, talk, play, and have fun. Replace this paragraph with a short description of your Discord server.</p>
+      </div>
+    </section>
+
+    <section id="features" class="wrap">
+      <div class="section-title">
+        <h2>What you'll find here</h2>
+        <p>There's always something to be part of.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">💬</div><h3>Active chats</h3><p>Talk about your interests and meet new people.</p></article>
+        <article class="card"><div class="icon">🎮</div><h3>Games & activities</h3><p>Share games, team up, and enjoy community activities.</p></article>
+        <article class="card"><div class="icon">🎉</div><h3>Community events</h3><p>Join events, conversations, and special activities.</p></article>
+      </div>
+    </section>
+
+    <section id="join" class="wrap">
+      <div class="join-box">
+        <h2>Ready to join us?</h2>
+        <p>Click below and come say hello on Discord.</p>
+        <a class="btn primary" href="https://discord.gg/tWGAX5j73h" target="_blank" rel="noopener">Join the server ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> YOUR SERVER NAME · Made for the community.</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
